@@ -1,0 +1,154 @@
+.hero {
+  padding-top: 120px;
+  padding-bottom: var(--spacing-3xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.heroContent {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  text-align: center;
+  position: relative;
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: var(--fs-display);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.1;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xl);
+  position: relative;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.highlightStatus {
+  background-color: var(--bg-status-highlight);
+  padding: 0.05em 0.3em;
+  border-radius: var(--radius-sm);
+  position: relative;
+}
+
+.underlineDecor {
+  position: relative;
+  display: inline;
+}
+
+.underlineDecor::after {
+  content: '';
+  position: absolute;
+  bottom: 0.05em;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    #e8a838,
+    #e8a838 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+
+.fingerEmoji {
+  display: inline-block;
+  margin-left: var(--spacing-sm);
+}
+
+.purpleBlob {
+  display: inline-block;
+  width: 40px;
+  height: 50px;
+  background: var(--color-accent-purple);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  vertical-align: middle;
+  margin-left: var(--spacing-sm);
+}
+
+.subtitle {
+  font-size: var(--fs-body);
+  color: var(--text-secondary);
+  max-width: 620px;
+  margin: 0 auto var(--spacing-3xl);
+  line-height: 1.7;
+}
+
+/* Pink decorative dots */
+.pinkDot {
+  position: absolute;
+  border-radius: var(--radius-full);
+  background: var(--color-accent-pink);
+  opacity: 0.6;
+}
+
+.pinkDot1 {
+  width: 8px;
+  height: 8px;
+  top: 20%;
+  right: 15%;
+}
+
+.pinkDot2 {
+  width: 12px;
+  height: 12px;
+  top: 40%;
+  left: 8%;
+}
+
+.pinkDot3 {
+  width: 6px;
+  height: 6px;
+  bottom: 30%;
+  right: 20%;
+}
+
+/* Red decorative curve on left */
+.decorCurveLeft {
+  position: absolute;
+  top: 100px;
+  left: -60px;
+  width: 200px;
+  height: 400px;
+  pointer-events: none;
+}
+
+.decorCurveLeft svg {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 1024px) {
+  .heading {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 100px;
+  }
+
+  .heading {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+
+  .decorCurveLeft {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.75rem;
+  }
+
+  .purpleBlob {
+    width: 24px;
+    height: 30px;
+  }
+}
